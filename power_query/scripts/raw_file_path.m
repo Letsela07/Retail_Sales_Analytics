@@ -1,0 +1,1 @@
+"C:\PROJECTS\Retail_Sales_Analytics\data\raw\Messy_Retail_Sales (1).csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
